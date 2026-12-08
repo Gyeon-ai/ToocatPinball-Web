@@ -1,0 +1,17 @@
+.idea
+node_modules
+.parcel-cache
+dist
+yarn-error.log
+dist-custom
+dist-preview
+src/custom/
+src/custom.ts
+src/preview.ts
+custom.html
+preview.html
+scripts/build-custom.sh
+
+# 또오냥 공 그림·아이콘 원본은 저장소에 올리지 않는다(암호화된 .png.enc만 올림, scripts/decrypt-balls.mjs)
+assets/balls/*.png
+
