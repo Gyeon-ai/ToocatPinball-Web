@@ -16,4 +16,4 @@ This project is based on [Marble Roulette](https://github.com/lazygyu/roulette).
 
 ## Images
 
-Marbles use the nine Ttoonyang (또오냥) ball pictures stored in `assets/balls/01.png`–`09.png` (`src/toonyangBall.ts`). They are the streamer's character art for this pinball site only, are not covered by the MIT license, and must not be redistributed or reused on other sites. The repository keeps them only as encrypted `.png.enc` files; the site build decrypts them. `assets/balls/icon-*.png` are resized copies of `assets/balls/08.png` on the site background colour and fall under the same terms.
+Marbles use the nine Ttoonyang (또오냥) ball pictures stored in `assets/balls/01.png`–`09.png` (`src/toonyangBall.ts`). They are the streamer's character art, used with Ttoonyang's permission for this pinball site only, are not covered by the MIT license, and must not be redistributed or reused on other sites. The repository keeps them only as encrypted `.png.enc` files; the site build decrypts them. `assets/balls/icon-*.png` are resized copies of `assets/balls/08.png` on the site background colour and fall under the same terms.
