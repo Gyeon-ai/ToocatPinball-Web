@@ -1,0 +1,12 @@
+{
+  "site": "또오냥",
+  "images": {
+    "keyEnv": "TOONYANG_KEY",
+    "magic": "TNBL1",
+    "dirs": [
+      "assets/balls"
+    ],
+    "label": "그림"
+  },
+  "manifestIcons": true
+}
